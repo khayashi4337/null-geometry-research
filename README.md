@@ -49,7 +49,7 @@ Structural analysis of Mochizuki's IUT theory using four necessary conditions N1
 
 A first-principles geometric derivation of CP violation (matter-antimatter asymmetry) from the adopted parent geometry G_ado (Klein parent curve + Fano plane + octonion) with **zero free parameters**. The eight geometric constants {r=π/8, a/r=3/(2π²), Δθ_K=1/12, C_j=π²/128, α=√(π/2), K=2/3, λ_eff=(8/π)⁴-3/4, θ_K,up=rμ_k} reproduce all seven CKM observables within at most 0.45σ of PDG measurements (χ²₇ = 0.461). Three generations enforced geometrically via PSL(2,7) ⊂ SU(3); fourth generation excluded. Maxwell's equations rewritten in null form on the null time direction. 270 pages, 12 main chapters + 20 supplementary chapters, 6 figures. Bilingual: Japanese + English.
 
-🔗 https://zenodo.org/records/19800882
+🔗 https://zenodo.org/records/19800883
 
 ---
 
